@@ -1,6 +1,5 @@
-tensorflow
-numpy
-matplotlib
-scikit-learn
-streamlit
-pillow
+
+tensorflow==2.16.1
+numpy==1.26.4
+streamlit==1.41.1
+Pillow==10.4.0
